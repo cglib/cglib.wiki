@@ -1,1 +1,17 @@
-Welcome to the cglib wiki!
+###cglib
+cglib is a powerful, high performance and quality Code Generation Library, It is used to extend JAVA classes and implements interfaces at runtime. See [samples](https://github.com/cglib/cglib/tree/master/src/proxy/samples) and [API documentation](http://cglib.sourceforge.net/apidocs/index.html) to learn more about features.
+
+This library is [free software,](http://www.apache.org/foundation/licence-FAQ.html) freely reusable for personal or commercial purposes.
+###Projects
+Open source projects use cglib and used by cglib:
+* "The [Byte Code Engineering Library](http://jakarta.apache.org/bcel) (formerly known as JavaClass) is intended to give users a convenient possibility to analyze, create, and manipulate (binary) Java class files (those ending with .class)." Used by cglib for Class file format manipulation.
+* "[XORM](http://xorm.sourceforge.net/) is an extensible object-relational mapping layer for Java applications. It provides interface-based persistence to RDBMSs while allowing developers to focus on the object model, not the physical layer." Uses cglib to generate persistent classes.
+* "[Hibernate](http://hibernate.sourceforge.net/) is a powerful, ultra-high performance object/relational persistence and query service for Java. Hibernate lets you develop persistent objects following common Java idiom, including association, inheritance, polymorphism, composition and the Java collections framework." Uses cglib to generate proxies for persistent classes.
+* "[The Java Class File Editor](http://staff.develop.com/halloway/code/gd.html) allows you to read / modify java .class files, either on disk or while loading classes at runtime. The project grew out of the Generic Delegator, which creates new classes on the fly, allowing you to dynamically implement a group of interfaces by forwarding them to a shim" Both cglib and JCFE provide dynamic proxy implementation
+* "[Voruta](http://voruta.sourceforge.net/) reduces JDBC code in application, it makes code more readable and safe, SQL procedures and queries are mapped to JAVA methods using custom javadoc tags and dynamic code generation at runtime. It needs no custom build tools or external files" Uses cglib to generate method implementations.
+* "[Nanning Aspects](http://nanning.codehaus.org/) is a simple yet scaleable aspect-oriented framework for Java."
+* "[Spring](http://www.springframework.org/) is a J2EE application framework based on code published in Expert One-on-One J2EE Design and Development http://www.wrox.com/books/1861007841.htm by Rod Johnson."
+* "[The iBATIS Database Layer](http://www.ibatis.com/) takes a different approach to solving the Object Relational mapping problem --it avoids it altogether!"
+* "[ASM](http://forge.objectweb.org/projects/asm) is a Java bytecode manipulation framework. It offers similar functionalities as BCEL or SERP, but is much more smaller and faster than these tools."
+* "[Proxool](http://proxool.sourceforge.net/) is a Java connection pool."
+
