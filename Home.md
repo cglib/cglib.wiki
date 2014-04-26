@@ -1,7 +1,13 @@
-###cglib
+###Description
 cglib is a powerful, high performance and quality Code Generation Library, It is used to extend JAVA classes and implements interfaces at runtime. See [samples](https://github.com/cglib/cglib/tree/master/src/proxy/samples) and [API documentation](http://cglib.sourceforge.net/apidocs/index.html) to learn more about features.
 
 This library is [free software,](http://www.apache.org/foundation/licence-FAQ.html) freely reusable for personal or commercial purposes.
+###Releases
+Latest Release: https://github.com/cglib/cglib/releases/latest
+All Releases: https://github.com/cglib/cglib/releases
+cglib-#.#_#.jar - binary distribution, CGLIB classes only, it must be used to extend cglib classes dependant on ASM API 
+cglib-nodep-#.#_#.jar - binary distribution, CGLIB and renamed ASM classes, not extendable 
+
 ###Projects
 Open source projects use cglib and used by cglib:
 * "The [Byte Code Engineering Library](http://jakarta.apache.org/bcel) (formerly known as JavaClass) is intended to give users a convenient possibility to analyze, create, and manipulate (binary) Java class files (those ending with .class)." Used by cglib for Class file format manipulation.
