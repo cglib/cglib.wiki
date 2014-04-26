@@ -12,7 +12,7 @@ cglib-#.#_#.jar - binary distribution, CGLIB classes only, it must be used to ex
 cglib-nodep-#.#_#.jar - binary distribution, CGLIB and renamed ASM classes, not extendable 
 
 ###Projects
-Open source projects use cglib and used by cglib:
+Open source projects that use cglib and are used by cglib:
 * "The [Byte Code Engineering Library](http://jakarta.apache.org/bcel) (formerly known as JavaClass) is intended to give users a convenient possibility to analyze, create, and manipulate (binary) Java class files (those ending with .class)." Used by cglib for Class file format manipulation.
 * "[XORM](http://xorm.sourceforge.net/) is an extensible object-relational mapping layer for Java applications. It provides interface-based persistence to RDBMSs while allowing developers to focus on the object model, not the physical layer." Uses cglib to generate persistent classes.
 * "[Hibernate](http://hibernate.sourceforge.net/) is a powerful, ultra-high performance object/relational persistence and query service for Java. Hibernate lets you develop persistent objects following common Java idiom, including association, inheritance, polymorphism, composition and the Java collections framework." Uses cglib to generate proxies for persistent classes.
