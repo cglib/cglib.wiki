@@ -15,3 +15,5 @@ Open source projects use cglib and used by cglib:
 * "[ASM](http://forge.objectweb.org/projects/asm) is a Java bytecode manipulation framework. It offers similar functionalities as BCEL or SERP, but is much more smaller and faster than these tools."
 * "[Proxool](http://proxool.sourceforge.net/) is a Java connection pool."
 
+###How To
+Visit [How To](https://github.com/cglib/cglib/wiki/How-To)
