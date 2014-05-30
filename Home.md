@@ -11,6 +11,8 @@ cglib-#.#_#.jar - binary distribution, CGLIB classes only, it must be used to ex
 
 cglib-nodep-#.#_#.jar - binary distribution, CGLIB and renamed ASM classes, not extendable 
 
+An introductory tutorial on using cglib [can be found here](http://mydailyjava.blogspot.no/2013/11/cglib-missing-manual.html).
+
 ###Projects
 Open source projects that use cglib and are used by cglib:
 * "The [Byte Code Engineering Library](http://jakarta.apache.org/bcel) (formerly known as JavaClass) is intended to give users a convenient possibility to analyze, create, and manipulate (binary) Java class files (those ending with .class)." Used by cglib for Class file format manipulation.
