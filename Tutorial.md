@@ -1,3 +1,5 @@
+Original article: http://mydailyjava.blogspot.no/2013/11/cglib-missing-manual.html
+
 Enhancer
 --------
 
