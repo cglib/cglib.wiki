@@ -270,7 +270,7 @@ public void testBulkBean() throws Exception {
 }
 ```
 
-The `BulkBean` takes an array of getter names, an array of setter names and an array of property types as its constructor arguments. The resulting instrumented class can then extracted as an array by `BulkBean#getPropertyBalues(Object)`. Similarly, a bean's properties can be set by `BulkBean#setPropertyBalues(Object, Object[])`.
+The `BulkBean` takes an array of getter names, an array of setter names and an array of property types as its constructor arguments. The resulting instrumented class can then extracted as an array by `BulkBean#getPropertyValues(Object)`. Similarly, a bean's properties can be set by `BulkBean#setPropertyValues(Object, Object[])`.
 
 Bean map
 --------
@@ -300,7 +300,7 @@ public interface SampleKeyFactory {
 }
 ```
 
-Now an instance of a a key can be created by:
+Now an instance of a key can be created by:
 
 ```java
 @Test
