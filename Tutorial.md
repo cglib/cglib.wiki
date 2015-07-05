@@ -76,7 +76,7 @@ public void testMethodInterceptor() throws Exception {
       if(method.getDeclaringClass() != Object.class && method.getReturnType() == String.class) {
         return "Hello cglib!";
       } else {
-        proxy.invokeSuper(obj, args);
+        return proxy.invokeSuper(obj, args);
       }
     }
   });
