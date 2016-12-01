@@ -240,7 +240,7 @@ Now you can copy properties from one bean to another:
 public void testBeanCopier() throws Exception {
   BeanCopier copier = BeanCopier.create(SampleBean.class, OtherSampleBean.class, false);
   SampleBean bean = new SampleBean();
-  myBean.setValue("Hello cglib!");
+  bean.setValue("Hello cglib!");
   OtherSampleBean otherBean = new OtherSampleBean();
   copier.copy(bean, otherBean, null);
   assertEquals("Hello cglib!", otherBean.getValue()); 
