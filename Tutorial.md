@@ -108,14 +108,14 @@ public void testCallbackFilter() throws Exception {
           @Override
           public Object loadObject() throws Exception {
             return "Hello cglib!";
-          };
-        }
+          }
+        };
       } else {
         return NoOp.INSTANCE; // A singleton provided by NoOp.
       }
     }
   };
-  enhancer.setSuperclass(MyClass.class);
+  enhancer.setSuperclass(SampleClass.class);
   enhancer.setCallbackFilter(callbackHelper);
   enhancer.setCallbacks(callbackHelper.getCallbacks());
   SampleClass proxy = (SampleClass) enhancer.create();
