@@ -1,5 +1,5 @@
 ### Description
-cglib is a powerful, high performance and quality Code Generation Library, It is used to extend JAVA classes and implements interfaces at runtime. See [samples](https://github.com/cglib/cglib/tree/master/cglib-sample) and [API documentation](http://cglib.sourceforge.net/apidocs/index.html) to learn more about features.
+cglib is a powerful, high performance and quality Code Generation Library. It is used to extend JAVA classes and implements interfaces at runtime. See [samples](https://github.com/cglib/cglib/tree/master/cglib-sample) and [API documentation](http://cglib.sourceforge.net/apidocs/index.html) to learn more about features.
 
 This library is [free software,](http://www.apache.org/foundation/licence-FAQ.html) freely reusable for personal or commercial purposes.
 ### Releases
