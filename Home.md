@@ -28,5 +28,5 @@ Open source projects that use cglib and are used by cglib:
 * "[Guice](https://code.google.com/p/google-guice/) is a lightweight dependency injection framework for Java 5 and above, brought to you by Google."
 * "[ModelMapper](http://modelmapper.org/) is an intelligent object mapping library that automatically maps objects to each other. It uses a convention based approach while providing a simple refactoring safe API for handling specific use cases."
 
-### How To
+### How To..
 Visit [How To](https://github.com/cglib/cglib/wiki/How-To)
